@@ -12,10 +12,6 @@ import Countdown from "../components/Countdown.js";
 import Sidebar from "../components/Sidebar.js";
 import { reverseTimer } from "../lib/reverseTimer";
 
-// Use dynamic import to ensure the component is rendered only on the client
-// This is good practice for components that rely heavily on browser APIs (like requestAnimationFrame)
-import DynamicGameWrapper from "@/components/DynamicGameWrapper";
-
 // global variables for easy reference
 
 // current issue info
@@ -172,6 +168,7 @@ export default function RumpusHomePage() {
                                 </p>*/}
 
                 <div className="featured-links">
+                  <Link href="/games">play our games</Link>
                   <Link href="/surveys">take our surveys</Link>
                   <Link href="/archive">browse the archive</Link>
                   <a
@@ -289,23 +286,6 @@ export default function RumpusHomePage() {
                                 </Link>
                             </div>
                         </article> */}
-
-            {/* ----------------- CARD 4: GAMES ----------------- */}
-            <article className="c-rumpus__item" id="section4">
-              <div className="c-rumpus__item-figure c-rumpus__gradient-bottom"></div>
-
-              <div className="c-rumpus__item-info">
-                <h1 className="c-rumpus__item-title">G A M E S</h1>
-                <p>
-                  {" "}
-                  brought to you with love from the Rumpus game department
-                  (we're hiring!){" "}
-                </p>
-                <main style={{ margin: "0 auto" }}>
-                  <DynamicGameWrapper />
-                </main>
-              </div>
-            </article>
           </ul>
         </section>
         {/* bottom right buttons (social media) */}

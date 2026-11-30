@@ -51,24 +51,37 @@ export default function Sidebar({ linkColor }) {
                         "play our games!",
                     ];
                     // here are the links that you can click on for each headline item
-                    const links = ["https://jmail.world/", "", "", "#section4"];
+                    const links = [
+                        { href: "https://jmail.world/", external: true },
+                        { href: "" },
+                        { href: "" },
+                        { href: "/games" },
+                    ];
 
                     return (
                         <div className="scrolling-headlines" aria-label="Latest headlines" role="region">
                             <div className="ticker">
                                 <div className="ticker-track">
                                     {headlines.concat(headlines).map((h, i) => {
-                                        const url = links[i % links.length];
+                                        const link = links[i % links.length];
                                         return (
                                             <span className="ticker-item" key={i}>
-                                                <a
-                                                    href={url || undefined}
-                                                    target={url ? "_blank" : undefined}
-                                                    rel={url ? "noopener noreferrer" : undefined}
-                                                    style={{ color: linkColor }}
-                                                >
-                                                    {h}
-                                                </a>
+                                                {link.external ? (
+                                                    <a
+                                                        href={link.href}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        style={{ color: linkColor }}
+                                                    >
+                                                        {h}
+                                                    </a>
+                                                ) : link.href ? (
+                                                    <Link href={link.href} style={{ color: linkColor }}>
+                                                        {h}
+                                                    </Link>
+                                                ) : (
+                                                    <span style={{ color: linkColor }}>{h}</span>
+                                                )}
                                             </span>
                                         );
                                     })}
@@ -108,9 +121,7 @@ export default function Sidebar({ linkColor }) {
                         <a href="/archive">Past Issues</a>
                     </li>
                     <li>
-                        <a href="#section4" onClick={e => handleNav(e, "#section4")}>
-                            Games
-                        </a>
+                        <Link href="/games">Games</Link>
                     </li>
                     <li>
                         <Link href="/about">About/Contact</Link>
@@ -155,9 +166,7 @@ export default function Sidebar({ linkColor }) {
                 <a href="#section3" onClick={(e) => handleNav(e, '#section3')}>Past Issues</a>
               </li> */}
                             <li>
-                                <a href="#section4" onClick={e => handleNav(e, "#section4")}>
-                                    Games
-                                </a>
+                                <Link href="/games">Games</Link>
                             </li>
                             <li>
                                 <Link href="/about">About/Contact</Link>
