@@ -11,6 +11,14 @@
     --shadow: color-mix(in oklab, var(--accent), var(--background) 5%);
     --single-box-bg: color-mix(in srgb, var(--highlight) 60%, transparent);
     --link: color-mix(in oklab, var(--accent), var(--background) 30%);
+
+    --bg: linear-gradient(
+        var(--shadow),
+        var(--highlight),
+        var(--highlight),
+        var(--highlight),
+        var(--highlight)
+    );
 }
 
 @media (prefers-color-scheme: dark) {
@@ -22,6 +30,13 @@
         --shadow: color-mix(in oklab, var(--accent), var(--foreground) 80%);
         --single-box: color-mix(in srgb, var(--accent) 50%, transparent);
         --link: color-mix(in oklab, var(--accent), var(--background) 60%);
+        --bg: linear-gradient(
+            var(--highlight),
+            var(--shadow),
+            var(--shadow),
+            var(--foreground),
+            var(--foreground)
+        );
     }
 }
 
@@ -29,7 +44,7 @@ html {
     margin: 0;
     /* background: #500a0a; */
     /* background-image: url(../public/decal.png); */
-    background-image: linear-gradient(var(--highlight), var(--shadow));
+    background-image: var(--bg);
     /* font-family: Arial, Helvetica, sans-serif; */
     text-align: center;
     color: var(--background);
@@ -167,7 +182,7 @@ a {
 }
 
 /* ----------------------------------------
-   TOP ISSUES LAYOUT  
+   TOP ISSUES LAYOUT
 ----------------------------------------- */
 
 .rumpus-top-issues {
@@ -461,15 +476,27 @@ section:nth-of-type(even) {
 
 /* Different gradients per card */
 .c-rumpus__gradient-top {
-    background: linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.6));
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0),
+        rgba(255, 255, 255, 0.6)
+    );
 }
 
 .c-rumpus__gradient-mid {
-    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0));
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.6),
+        rgba(255, 255, 255, 0)
+    );
 }
 
 .c-rumpus__gradient-bottom {
-    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.1));
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.5),
+        rgba(255, 255, 255, 0.1)
+    );
 }
 
 /* Card body */
@@ -750,7 +777,8 @@ section:nth-of-type(even) {
     border-color: var(--accent);
     color: var(--foreground);
     transform: translate(-0.15rem, -0.15rem);
-    box-shadow: 0.25rem 0.25rem color-mix(in srgb, var(--accent), transparent 50%);
+    box-shadow: 0.25rem 0.25rem
+        color-mix(in srgb, var(--accent), transparent 50%);
 }
 
 .featured-links a:active {
