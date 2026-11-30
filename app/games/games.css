@@ -1,0 +1,130 @@
+.games-page {
+    min-height: 100vh;
+    padding: 3rem 1.5rem 6rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    box-sizing: border-box;
+}
+
+/* ----------------------------------------
+   HEADER
+----------------------------------------- */
+
+.games-header {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    text-align: center;
+    color: #fff;
+}
+
+.games-logo-link {
+    display: block;
+    line-height: 0;
+}
+
+.games-logo {
+    width: min(420px, 80vw);
+    height: auto;
+}
+
+.games-title {
+    margin: 0;
+    font-size: clamp(2.5rem, 7vw, 4.5rem);
+    letter-spacing: 0.2em;
+    text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.35);
+}
+
+.games-tagline {
+    margin: 0;
+    font-style: italic;
+    color: #f3eaea;
+}
+
+.games-home-link {
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+    padding-bottom: 1px;
+}
+
+.games-home-link:hover {
+    border-bottom-color: #fff;
+}
+
+/* ----------------------------------------
+   GAMES CARD
+----------------------------------------- */
+
+.games-card {
+    width: min(1000px, 100%);
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+
+    border: 1px solid #202330;
+    border-radius: 12px;
+    background: var(--single-box-bg);
+
+    /* Frosted glass */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    /* Soft bevel edges */
+    box-shadow:
+        inset 2px 2px 6px rgba(255, 255, 255, 0.35),
+        inset -2px -2px 6px rgba(0, 0, 0, 0.35),
+        0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+@media (prefers-color-scheme: dark) {
+    .games-card {
+        border-color: #441a1a;
+        background: #c367676c;
+    }
+}
+
+.games-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ----------------------------------------
+   MOBILE
+----------------------------------------- */
+
+@media (max-width: 768px) {
+    .games-page {
+        padding: 1.5rem 0.75rem 3rem;
+        gap: 1.25rem;
+    }
+
+    .games-card {
+        padding: 20px 8px;
+    }
+
+    .games-list main,
+    .games-list .game-container {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+    }
+
+    .games-list .game-container {
+        padding: 8px;
+    }
+
+    .games-list canvas {
+        max-width: 100%;
+        height: auto;
+    }
+}
