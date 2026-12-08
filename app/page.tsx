@@ -144,21 +144,42 @@ export default function RumpusHomePage() {
                   <div className=" = c-rumpus__item"
                     // style={{ height: "600px" }}
                   >
+                    <div style={{display: "flex"}}>
                     <Image
                         src="/50 MOST.webp"
                         alt="a 50 most article from long ago"
                         width={300}
                         height={300}
-                        style={{ margin: '0 auto' }}
+                        style={{ margin: '0 auto', flex:1 }}
+
                     />
-                    <h3>it's here. the moment you've been waiting for: <a
-                        href="https://docs.google.com/forms/d/e/1FAIpQLSeT0z_mO90fA3wZbKqm0zkExe_Ixpt3bJybXK4dkWB-pkc9Dg/viewform"
-                        target="_blank"
-        rel="noopener noreferrer"
-                    >nominate someone for 50 most!</a> <br />
+                      <h3>it's here. the moment you've been waiting for: <br />
+                        <div className="featured-links">
+                        <h2 style={{ fontSize:"30px"}} >
+                        <Link
+                          href="https://docs.google.com/forms/d/e/1FAIpQLSeT0z_mO90fA3wZbKqm0zkExe_Ixpt3bJybXK4dkWB-pkc9Dg/viewform"
+                          target="_blank"
+                              rel="noopener noreferrer"
+                              style={{width : "70%"}}
+                        >
+                          click here to nominate someone for 50 most!
+
+                        </Link>
+                          </h2>
+                        </div>
+                      <br />
                       whether you have a hot senior in mind, or are just that self confident, nominate someone that
                       you think is one of the 50 hottest people at Yale
-                    </h3>
+                      </h3>
+                      <Image
+                          src="/50 MOST 2.webp"
+                          alt="a 50 most article from long ago"
+                          width={300}
+                          height={300}
+                          style={{ margin: '0 auto', flex:1 }}
+
+                      />
+                    </div>
 
                   </div>
 
