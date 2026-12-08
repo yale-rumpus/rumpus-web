@@ -12,7 +12,7 @@
     "dependencies": {
         "@vercel/analytics": "^1.6.1",
         "@vercel/speed-insights": "^1.3.1",
-        "next": "^16.4.6",
+        "next": "^16.5.0",
         "react": "19.2.0",
         "react-dom": "19.2.0",
         "sass": "^1.108.2"
@@ -22,8 +22,8 @@
         "@types/node": "^20.19.43",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
-        "baseline-browser-mapping": "^2.11.40",
-        "oxlint": "^1.95.0",
+        "baseline-browser-mapping": "^2.11.42",
+        "oxlint": "^1.96.0",
         "tailwindcss": "^4.3.5",
         "typescript": "^5.9.3"
     },
