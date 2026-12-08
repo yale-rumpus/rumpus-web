@@ -141,20 +141,27 @@ export default function RumpusHomePage() {
                             <div className="c-rumpus__item-info">
                                 <h2 className="c-rumpus__item-title">Featured</h2>
 
-                                {/*<a
-                                    href="https://www.instagram.com/p/Dc_aRU-EdVm/"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                >
-                                    <Image
-                                        src="/apply.png"
-                                        alt="apply image"
-                                        width={300}
-                                        height={300}
-                                        style={{ margin: "0 auto" }}
-                                    />
-                                    <p>click here for more details on our instagram page!</p>
-                                </a>*/}
+                  <div className=" = c-rumpus__item"
+                    // style={{ height: "600px" }}
+                  >
+                    <Image
+                        src="/50 MOST.webp"
+                        alt="a 50 most article from long ago"
+                        width={300}
+                        height={300}
+                        style={{ margin: '0 auto' }}
+                    />
+                    <h3>it's here. the moment you've been waiting for: <a
+                        href="https://docs.google.com/forms/d/e/1FAIpQLSeT0z_mO90fA3wZbKqm0zkExe_Ixpt3bJybXK4dkWB-pkc9Dg/viewform"
+                        target="_blank"
+        rel="noopener noreferrer"
+                    >nominate someone for 50 most!</a> <br />
+                      whether you have a hot senior in mind, or are just that self confident, nominate someone that
+                      you think is one of the 50 hottest people at Yale
+                    </h3>
+
+                  </div>
+
                                 {/*<p>
                                     or email us directly at{" "}
                                     <a href="mailto:yalerumpus@gmail.com?subject=[NAME]'s%20Asstastic%20Rumpus%20Application&body=Write%20your%20application%20here">
